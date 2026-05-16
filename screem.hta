@@ -1,0 +1,48 @@
+<html>
+<head>
+    <title>Meaw GIF</title>
+    <HTA:APPLICATION
+        APPLICATIONNAME="Meaw GIF"
+        BORDER="none"
+        CAPTION="no"
+        INNERBORDER="no"
+        MAXIMIZE="yes"
+        MINIMIZE="no"
+        NAVIGABLE="no"
+        SCROLL="no"
+        SHOWINTASKBAR="no"
+        SINGLEINSTANCE="yes"
+        SYSMENU="no"
+        WINDOWSTATE="maximize"
+    />
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            width: 100%;
+            height: 100%;
+            background: transparent;
+        }
+        #gifContainer {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+        }
+        #meawGif {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+    <div id="gifContainer">
+        <img id="meawGif" src="meaw.gif" alt="Meaw"
+             onerror="this.remove(); document.getElementById('gifContainer').innerHTML = '<div style=&quot;color: red; text-align: center; margin-top: 50px; font-family: Arial;&quot;>Ошибка: файл meaw.gif не найден!</div>';">
+    </div>
+</body>
+</html>
